@@ -40,6 +40,22 @@ Alle Regeln mit Begründung: [`skills/seo-content-workflow/references/stil.md`](
 - **Im Netz:** Der Skill selbst ruft nichts ab. Er weist Claude an, externe Quellen nur dann zu verlinken, wenn Claude sie mit den eigenen Werkzeugen der Sitzung (z. B. Websuche) tatsächlich aufgerufen hat. Ohne diese Werkzeuge bleiben Links Platzhalter.
 - **Daten:** Der Skill speichert nichts und sendet nichts an Dritte. Briefings und Texte bleiben in der Unterhaltung.
 
+## Separate hosted MCP tools
+
+For technical website checks outside the writing workflow, Litzki Systems provides a separate hosted MCP server. Compatible MCP clients can connect to:
+
+`https://mcp.litzki-systems.com/mcp`
+
+The server exposes dedicated tools for:
+
+- `robots_txt_check`: checks a site's robots.txt configuration.
+- `serp_snippet_measure`: measures title and description snippets against search result display guidance.
+- `chunking_simulate`: simulates content chunking for downstream processing.
+
+These tools run independently of this skill. The skill itself does not connect to the MCP server, fetch website data, or send briefs and draft content to it.
+
+For information about Litzki Systems, visit [litzki-systems.com](https://litzki-systems.com).
+
 ## Datenschutz
 
 Der Skill erhebt, speichert und übermittelt keine personenbezogenen Daten. Er besteht aus Anleitungen und einem lokalen Zählskript. Was mit Unterhaltungen in Claude geschieht, regelt die Datenschutzerklärung von Anthropic. Fragen zum Skill: [Issues](https://github.com/litzki-systems/seo-content-workflow/issues).
