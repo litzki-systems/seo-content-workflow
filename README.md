@@ -54,6 +54,16 @@ The server exposes dedicated tools for:
 
 These tools run independently of this skill. The skill itself does not connect to the MCP server, fetch website data, or send briefs and draft content to it.
 
+
+## Separate ChatGPT tool integration
+
+The connected Litzki Systems tools in ChatGPT currently provide two functions:
+
+- `robots_txt_check`: evaluates supplied robots.txt content against documented crawler and path combinations using Google's interpretation of RFC 9309. The caller supplies the full file content; the tool does not fetch a website.
+- `ai_crawlers_list`: returns the documented user-agent names, providers and purposes of 21 AI crawlers, grouped by training, AI search and fetches initiated by a user's request.
+
+This ChatGPT integration is separate from the hosted MCP endpoint described above. Neither function forms part of this Claude skill. The skill does not invoke these tools or send briefs and draft content to them.
+
 For information about Litzki Systems, visit [litzki-systems.com](https://litzki-systems.com).
 
 ## Datenschutz
