@@ -9,6 +9,7 @@ Jeden Punkt prüfen. Bei einem Mangel: Stufe in Klammern ist die, in der er beho
 - [ ] Die Kernaussage steht wörtlich oder sinngemäß im Text, bevorzugt in Einleitung oder Schluss. (3)
 - [ ] Jede Erfahrungsaussage hat einen Urheber; Lücken sind als `[OFFEN: …]` markiert. (2)
 - [ ] Jede Zahl, Frist, Kostenangabe und Rechtsaussage hat eine Quelle oder ist als offen markiert. (2)
+- [ ] Jede Zahl und jede Quellenangabe einzeln gegen die Primärquelle geprüft: Wer hat den Wert veröffentlicht, für welchen Fall gilt er (z. B. Title oder Description, Desktop oder Mobil), weichen andere Quellen ab? Sammelangaben aus Werkzeug-Ausgaben aufgelöst, nie ungeprüft übernommen. Gibt es mehrere Richtwerte, nennt der Text, welcher gemeint ist. Gilt auch für Bilder und Alt-Texte. (2)
 - [ ] Keine erfundenen Kundenstimmen, Zitate, Fälle oder Studien. (2)
 - [ ] Jede „Wir“-Aussage über Leistungen und Arbeitsweise des Kunden steht so im Briefing oder ist als offen markiert. (2)
 - [ ] FAQ beantworten Fragen, die der Hauptteil nicht schon beantwortet. (3)

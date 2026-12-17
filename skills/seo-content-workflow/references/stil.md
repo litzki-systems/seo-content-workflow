@@ -21,10 +21,12 @@ Jede Regel nennt ihren Grund. Wo der Grund im Einzelfall nicht greift, geht Gena
 - **Jeder Satz bringt etwas Neues.** Sätze, die nur ankündigen („Im Folgenden schauen wir uns an …“), zusammenfassen, was gerade stand, oder Stimmung machen, fallen weg.
 - **Übergänge benennen Beziehungen**: deshalb, dagegen, danach, unter dieser Bedingung. Ein Übergang ersetzt keine fehlende Begründung.
 - **Gleiche Dinge gleich benennen.** Heißt es einmal „Beratungsgespräch“, heißt es nicht drei Absätze später „Erstgespräch“, wenn dasselbe gemeint ist. Wechselnde Begriffe lassen Leser vermuten, es gehe um etwas anderes.
+- **Überschriften natürlich formulieren.** H1 und SEO-Titel kommen standardmäßig ohne Doppelpunkt aus. Vermeide das schematische Muster „Keyword: erklärender Untertitel“. Verwende einen Doppelpunkt nur, wenn er eine echte inhaltliche Gliederung ausdrückt oder eine konkrete redaktionelle Vorgabe ihn verlangt. Formuliere den Titel als eigenständige, natürliche Aussage.
 
 ## 2. Satzbau
 
 - **Aktiv mit handelnder Person.** „Das Finanzamt prüft den Antrag“ statt „Der Antrag wird geprüft“. Wer handelt, ist für die Leserin oft die eigentliche Information. Passiv bleibt erlaubt, wenn die handelnde Person wirklich unwichtig oder unbekannt ist.
+- **Konkrete Akteure benennen.** Wenn Menschen eine Aufgabe übernehmen, nenne die verantwortliche Person oder Rolle. Abstrakte Funktionsbegriffe wie „HR“, „die Verwaltung“ oder „das Management“ beschreiben den organisatorischen Bereich, ersetzen jedoch keine bekannten handelnden Personen. Schreibe beispielsweise „HR-Beauftragte koordinieren die Personalplanung“, wenn genau diese Rolle gemeint ist. Vermeide Konstruktionen wie „Für HR entstehen daraus Anforderungen“, wenn eine konkrete Aufgabe beschrieben wird.
 - **Indikativ.** „Das kostet 50 Euro“ statt „Das würde etwa 50 Euro kosten“. Der Konjunktiv macht Aussagen weich, ohne sie genauer zu machen. Erlaubt bleibt er für indirekte Rede (Konjunktiv I) und echte Bedingungen.
 - **Keine Verlaufsformen.** Nicht „am Überlegen sein“, „dabei sein, etwas zu tun“, „gerade dabei sein“. Sie sind umgangssprachlich und verlängern den Satz.
 - **Kurze Sätze, aber keine Telegramme.** Ein Gedanke je Satz; Nebensätze, wenn sie den Gedanken genauer machen. Richtwert: im Mittel unter 15 Wörter.
@@ -68,6 +70,8 @@ Neutral heißt nicht umständlich. Lässt sich eine Stelle nur mit einer gestelz
 - Einheitlich im ganzen Text, einschließlich Title, Meta-Description, Alt-Texten und FAQ.
 - **Das Fokus-Keyword steht in der Form, in der gesucht wird**, an seinen SEO-Positionen (Title, H1, Slug; in der Einleitung Such- oder Satzform). „Selbstständig als Ernährungsberater“ bleibt dort so stehen, auch wenn der übrige Text neutral formuliert. Diese Ausnahme steht in der Auftragskarte, damit niemand sie für einen Fehler hält. Sie gilt nur für das Fokus-Keyword, nicht für Personenbezeichnungen aus Begriffslisten oder FAQ-Überschriften.
 
+- **Keyword-Schreibweise und sichtbare Orthografie getrennt prüfen.** Keyword-Tools liefern Suchbegriffe häufig in Kleinschreibung. Übernimm diese Form nicht automatisch in sichtbare Linkanker oder redaktionelle Texte. Erhalte die Keywordphrase und korrigiere Groß- und Kleinschreibung nach den Regeln der Zielsprache, insbesondere bei Substantiven und Abkürzungen. Wenn der Kunde eine unveränderliche Zeichenfolge ausdrücklich verlangt, dokumentiere den Konflikt und hole vor der Korrektur eine Freigabe ein.
+
 ## 5. Zeichensetzung und Hervorhebung
 
 - **Keine Gedankenstriche als Satzverbinder.** Statt „Die Anmeldung ist einfach – sie dauert zehn Minuten“ zwei Sätze: „Die Anmeldung ist einfach. Sie dauert zehn Minuten.“ Der Gedankenstrich als Verbinder ist eines der deutlichsten Kennzeichen maschinell erzeugter Texte, und zwei Sätze lesen sich leichter. Der Bis-Strich in Spannen (10–20 Euro, Mo–Fr) bleibt.
@@ -96,3 +100,12 @@ Diese Wendungen kennzeichnen generische Texte. Ersetze sie durch die konkrete Au
 ## 7. Rechtschreibung
 
 Amtliche Regelung (Duden). Bei Varianten die Duden-Empfehlung, einheitlich im Text. Zahlen bis zwölf im Fließtext als Wort, außer vor Einheiten und in Tabellen.
+
+Zusätzliche Abschlussprüfungen:
+
+- **Komposita:** Prüfe Zusammensetzungen mit Abkürzungen und englischen Fachbegriffen auf die korrekte Bindestrichschreibung, zum Beispiel „HR-Planung“, „Self-Service“ und „HR-Self-Service“.
+- **Parallelkonstruktionen:** Prüfe gleichrangige Satzglieder auf vollständige grammatische Symmetrie. Wiederhole Präpositionen und Bezugswörter, wenn die Konstruktion sie benötigt.
+- **Zahlenschreibung:** Vereinheitliche die Schreibweise innerhalb vergleichbarer Zahlenreihen. Bei Prozentangaben und anderen Zahlen mit Einheiten stehen Ziffern.
+- **Tempus:** Prüfe jeden Tempuswechsel anhand des Zeitbezugs. Historische Befunde und aktuelle Regeln erhalten jeweils ein passendes, konsistentes Tempus.
+- **Datumsbezug:** Formuliere Jahres- und Zeitangaben eindeutig und natürlich.
+

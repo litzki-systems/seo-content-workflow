@@ -15,7 +15,7 @@ Von Thorsten Litzki · [Litzki Systems](https://litzki-systems.com). Entstanden 
 | 3 Gliederung | H1, Einleitung mit Antwort zuerst, H2/H3 je Suchfrage, FAQ, CTA |
 | 4 Entwurf | Fließtext nach festen Stilregeln |
 | 5 Optimierung | Begriffslisten einbauen, Überschriften schärfen, Links, Kürzen |
-| 6 Prüfung | Prüfprotokoll nach Checkliste, Mängel werden in der verursachenden Stufe behoben |
+| 6 Prüfung | Prüfprotokoll nach Checkliste, 3-Persona-Prüfung plus extreme Prüfer (Fachprüfer, Abmahnanwalt, missgünstiger Fachkollege, Leser am Rand der Zielgruppe, Auftraggeber), Mängel werden in der verursachenden Stufe behoben |
 | 7 Veröffentlichung | SEO-Title, Meta-Description, Slug, Bildvorschläge mit Dateinamen und Alt-Texten |
 
 Ohne andere Angabe hält der Skill nach Stufe 1 und nach Stufe 3 an und wartet auf Freigabe. Mit „einfach durchlaufen“ geht er ohne Halt bis zum Ende. Er kann auch mitten im Ablauf einsteigen: nur Lektorat, nur Title und Meta, einen Text kürzen oder einen bestehenden Text optimieren.
@@ -34,18 +34,30 @@ Ein Absatz, ein Zweck. Antwort zuerst. Aktiv und Indikativ. Keine Gedankenstrich
 
 Alle Regeln mit Begründung: [`skills/seo-content-workflow/references/stil.md`](skills/seo-content-workflow/references/stil.md).
 
+### Was der Skill ausführt und abruft
+
+- **Lokal:** `scripts/zaehlen.py` zählt Wörter und Zeichen. Es liest nur die Textdatei, die Claude ihm übergibt, nutzt nur die Python-Standardbibliothek und sendet nichts.
+- **Im Netz:** Der Skill selbst ruft nichts ab. Er weist Claude an, externe Quellen nur dann zu verlinken, wenn Claude sie mit den eigenen Werkzeugen der Sitzung (z. B. Websuche) tatsächlich aufgerufen hat. Ohne diese Werkzeuge bleiben Links Platzhalter.
+- **Daten:** Der Skill speichert nichts und sendet nichts an Dritte. Briefings und Texte bleiben in der Unterhaltung.
+
+For information about Litzki Systems, visit [litzki-systems.com](https://litzki-systems.com).
+
+## Datenschutz
+
+Der Skill erhebt, speichert und übermittelt keine personenbezogenen Daten. Er besteht aus Anleitungen und einem lokalen Zählskript. Was mit Unterhaltungen in Claude geschieht, regelt die Datenschutzerklärung von Anthropic. Fragen zum Skill: [Issues](https://github.com/litzki-systems/seo-content-workflow/issues).
+
 ## Installation
 
 ### claude.ai (Web, Desktop, App)
 
-1. Unter [Releases](https://github.com/litzki-systems/seo-content-workflow/releases) die Datei `seo-content-workflow.zip` herunterladen.
+1. Unter [Releases](https://github.com/litzki-systems/seo-content-workflow/releases) beim neuesten Release die Datei `seo-content-workflow.zip` herunterladen.
 2. In Claude unter den Einstellungen die Skills öffnen und die ZIP-Datei hochladen. Code-Ausführung muss eingeschaltet sein. Anleitung von Anthropic: [Use Skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### Claude Code
 
 ```
 /plugin marketplace add litzki-systems/seo-content-workflow
-/plugin install seo-content-workflow@litzki-systems
+/plugin install litzki-seo-content-workflow@litzki-systems
 ```
 
 Oder von Hand: den Ordner `skills/seo-content-workflow` nach `~/.claude/skills/` kopieren.
@@ -63,7 +75,7 @@ Den Ordner `skills/seo-content-workflow` über die Skills-Schnittstelle hochlade
 
 ## Gemessen statt geschätzt
 
-Der Skill wurde an vier Testaufträgen geprüft, jeweils mit und ohne Skill: Ratgeber aus einem Briefing, Lektorat eines Kundentexts, nur Title/Meta/Slug mit unlösbarer Längenvorgabe, unvollständiger Auftrag. Bewertet wurden 34 überprüfbare Punkte, Zeichen und Wörter per Skript nachgezählt, Zahlen in zitierten Quellen nachgeschlagen.
+Der Skill wurde in Version 1.0.0 an vier Testaufträgen geprüft, jeweils mit und ohne Skill: Ratgeber aus einem Briefing, Lektorat eines Kundentexts, nur Title/Meta/Slug mit unlösbarer Längenvorgabe, unvollständiger Auftrag. Bewertet wurden 34 überprüfbare Punkte, Zeichen und Wörter per Skript nachgezählt, Zahlen in zitierten Quellen nachgeschlagen.
 
 | | erfüllt |
 |---|---|
@@ -83,6 +95,18 @@ skills/seo-content-workflow/
   evals/                 Testfälle
 ```
 
+## Versionen
+
+**1.1.1 (16.12.2026)**
+
+- Ausformulierte Überschriften mit Keyword vorn, jede Suchfrage bekommt eine Überschrift.
+- Jede Zahl und Quelle wird einzeln an der Primärquelle geprüft.
+- Ergänzte Stilregeln und zusätzliche Prüfrollen neben den drei Personas.
+
+Zum Aktualisieren in Claude den bisherigen Skill durch die neue ZIP-Datei ersetzen. In Claude Code: `/plugin marketplace update litzki-systems`.
+
+**1.0.0** Erste Fassung.
+
 ## Lizenz
 
 MIT, siehe [LICENSE](LICENSE). Rückmeldungen und Verbesserungen gern als Issue.
@@ -95,4 +119,4 @@ MIT, siehe [LICENSE](LICENSE). Rückmeldungen und Verbesserungen gern als Issue.
 
 It never invents first-hand experience, sources or metrics: missing client experience is marked `[OFFEN: …]` and turned into questions for the client; keyword research and term lists come from the user's own tools; external links are only used if actually fetched. Gender-inclusive language defaults to neutral wording, with the client's style guide or the generic masculine as options.
 
-Install: download `seo-content-workflow.zip` from Releases and upload it in Claude's settings, or in Claude Code run `/plugin marketplace add litzki-systems/seo-content-workflow` and `/plugin install seo-content-workflow@litzki-systems`. The skill's instructions are in German and it writes German only. Licence: MIT.
+Install: download `seo-content-workflow.zip` from Releases and upload it in Claude's settings, or in Claude Code run `/plugin marketplace add litzki-systems/seo-content-workflow` and `/plugin install litzki-seo-content-workflow@litzki-systems`. The skill's instructions are in German and it writes German only. Licence: MIT.

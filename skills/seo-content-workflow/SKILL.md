@@ -24,7 +24,7 @@ Der Grundsatz dahinter: Ein guter SEO-Text beantwortet die Suchanfrage schneller
 | 3 Gliederung | Gliederung mit Keyword-Plan | Jeder Abschnitt hat genau einen Zweck und eine Suchfrage |
 | 4 Entwurf | Fließtext | Stilregeln eingehalten, Wortzahl im Rahmen |
 | 5 Optimierung | optimierter Text | Begriffe natürlich eingebaut, Links echt oder als Platzhalter |
-| 6 Prüfung | Prüfprotokoll | Keine offenen Mängel außer markierten Rückfragen |
+| 6 Prüfung | Prüfprotokoll, 3-Persona-Prüfung und extreme Prüfer | Keine offenen Mängel außer markierten Rückfragen |
 | 7 Veröffentlichung | Paket für das CMS | Title, Meta, Slug, Bilder vollständig |
 
 ### Halten oder durchlaufen
@@ -71,21 +71,24 @@ Fasse das Ergebnis als **Auftragskarte** zusammen (Vorlage unter „Ausgabe“).
 
 Sammle, was in den Text muss und nicht aus dem Allgemeinwissen kommt:
 
-- **Erfahrung des Kunden**: Fälle, Zahlen aus dem eigenen Betrieb, typische Fehler, die er bei Kunden sieht, eigene Vorgehensweise. Nur aus dem, was vorliegt (Briefing, Interview, Website, frühere Texte des Kunden).
+- **Erfahrung des Kunden**: Fälle, Zahlen aus dem eigenen Betrieb, typische Fehler, die er bei Kunden sieht, eigene Vorgehensweise. Nur aus dem, was vorliegt (Briefing, Interview, Website, frühere Texte des Kunden). Lies bereits veröffentlichte Texte, Ratgeber und eBooks des Kunden zum Thema, **bevor** du Fragen stellst; frage nur nach dem, was dort fehlt.
 - **Fakten mit Quelle**: Gesetze, Normen, Fristen, Kosten, Statistiken. Nur mit Quelle, die der Nutzer geliefert hat oder die du tatsächlich aufrufen und lesen konntest. Notiere zu jeder Quelle Herausgeber und Stand. Bevorzuge die neueste verfügbare Fassung; Daten, die älter als drei Jahre sind, nur mit Jahresangabe im Text. Bei Angaben, die sich ändern (Förderung, Preise, Rechtslage), gehören angekündigte Änderungen von derselben Quelle mit in den Text, und das Stand-Datum steht im Prüfprotokoll.
 - **Fragen der Zielgruppe**: aus dem Briefing, aus „Weitere Fragen“-Listen, aus der Keyword-Recherche.
+- **Abgrenzung**: Prüfe, ob das Thema auf der Zielwebsite oder in einem anderen geplanten Text schon behandelt wird, und ob eigene Texte des Kunden ähnlich formuliert sind (doppelter Inhalt). Überschneidungen werden vor der Gliederung festgelegt, nicht nach dem Entwurf.
 
-Wo Erfahrung fehlt, formuliere konkrete Fragen an den Kunden (höchstens fünf, jede in einem Satz beantwortbar). Ohne Antworten geht es weiter: Die Stellen werden im Text als `[OFFEN: Erfahrung des Kunden: …]` markiert. Einzelheiten und Beispiele in [references/erfahrung.md](references/erfahrung.md).
+**Interna schützen** (bei Texten über eigene Systeme, Fallstudien, Werkzeuge): Prinzip erklären, Umsetzung intern lassen. Nicht in den Text: Server-Adressen, Endpunkte, Werkzeug- und Funktionsnamen, Grenzwerte, Prompts, Commit-Hashes, Rollen und Rechte. Grenzfälle vor dem Entwurf als Entscheidung vorlegen.
+
+Wo Erfahrung fehlt, formuliere konkrete Fragen an den Kunden (höchstens fünf, jede in einem Satz beantwortbar). Erkläre bei jeder Frage kurz, wofür du die Antwort brauchst. Ohne Antworten geht es weiter: Die Stellen werden im Text als `[OFFEN: Erfahrung des Kunden: …]` markiert. Einzelheiten und Beispiele in [references/erfahrung.md](references/erfahrung.md).
 
 ## Stufe 3: Gliederung
 
 - **H1** mit Fokus-Keyword in Suchform, möglichst weit vorne, als Versprechen an die Suchenden.
 - **Einleitung** (40 bis 80 Wörter): Fokus-Keyword im ersten oder zweiten Satz, in Satzform eingebunden (Regeln in seo.md, Abschnitt 1). Danach die direkte Antwort auf die Suchanfrage, dann was der Text darüber hinaus bietet. Keine Hinführung, keine rhetorische Frage als Einstieg.
-- **H2/H3**: je Abschnitt eine Suchfrage oder ein Pain Point. Zu jeder Überschrift eine Zeile: Zweck, geplante Keywords, geplantes Material (Erfahrung, Fakt, Beispiel).
+- **H2/H3**: je Abschnitt eine Suchfrage oder ein Pain Point. Überschriften immer ausformulieren, nie nur ein oder zwei Wörter: Keyword oder Nebenkeyword vorne, dazu Nutzen oder Frage mit direkter Ansprache der Leserin (z. B. „Wärmepumpe im Altbau: So prüfen Sie, ob Ihr Haus geeignet ist“ statt „Wärmepumpe im Altbau“). Jedes Nebenkeyword steht mindestens einmal in einer H2 oder H3. Bei Erfahrungsabschnitten in der Ich-Form dürfen H3 Handlungsempfehlungen an die Leserin sein, der Text darunter bleibt Erfahrung. Zu jeder Überschrift eine Zeile: Zweck, geplante Keywords, geplantes Material (Erfahrung, Fakt, Beispiel).
 - **FAQ**: 3 bis 5 Fragen, die im Hauptteil noch nicht beantwortet sind. Jede Antwort beginnt mit der Antwort (2 bis 4 Sätze).
 - **CTA**: eine Handlung, passend zum CTA-Ziel.
 
-Prüfe: Deckt die Gliederung alle Pain Points ab? Beantwortet die Einleitung die Suchanfrage? Gibt es Abschnitte, die zwei Dinge wollen? Dann teilen.
+Prüfe: Deckt die Gliederung alle Pain Points ab? Beantwortet die Einleitung die Suchanfrage? Beantwortet eine Überschrift jede Suchfrage aus der Recherche (auch „Wo finde ich …?“)? Gibt es Abschnitte, die zwei Dinge wollen? Dann teilen.
 
 ## Stufe 4: Entwurf
 
@@ -96,6 +99,7 @@ Schreibe den Text nach der Gliederung. Lies vorher [references/stil.md](referenc
 - Keine Gedankenstriche als Satzverbinder, stattdessen neuer Satz.
 - Keine KI-Floskeln (Liste in stil.md).
 - Gendern nach Auftragskarte, im ganzen Text einheitlich.
+- Formatierungswünsche des Kunden (Fett, Kursiv, Zitate, Tabellen) haben Vorrang vor den Standardregeln in stil.md.
 
 Halte die Wortzahl mit 10 Prozent Spielraum ein. Zähle nach, statt zu schätzen: Speichere den Text als Markdown-Datei und führe `python3 scripts/zaehlen.py <datei>` aus (Pfad relativ zum Ordner dieses Skills). Das Skript zählt nur Fließtext, ohne Überschriften, Tabellen und Platzhalter. Ohne Code-Ausführung zähle von Hand nach derselben Regel. Nenne die Zahl.
 
@@ -112,7 +116,25 @@ Hat der Nutzer ein Content-Score-Werkzeug, bitte ihn, den Text dort zu messen un
 
 ## Stufe 6: Prüfung
 
-Gehe die Checkliste in [references/abnahme.md](references/abnahme.md) vollständig durch. Für jeden Mangel gilt: Benenne ihn, ordne ihn der verursachenden Stufe zu und behebe ihn dort. Ein Lektorat ändert Sprache, nicht Inhalt, Keywords oder Ton.
+Gehe die Checkliste in [references/abnahme.md](references/abnahme.md) vollständig durch. Die 3-Persona-Prüfung unten samt extremen Prüfern ist Pflicht, auch bei kurzen Texten wie LinkedIn-Beiträgen, und läuft vor der ersten Ausgabe an den Nutzer, nicht erst auf Nachfrage. Jede Zahl und jede Quellenangabe wird dabei einzeln gegen die Primärquelle geprüft: wer den Wert veröffentlicht hat, für welchen Fall er gilt (z. B. Title oder Description, Desktop oder Mobil), ob andere Quellen abweichen. Sammelangaben aus Werkzeug-Ausgaben werden aufgelöst, nie ungeprüft übernommen; bei mehreren Richtwerten nennt der Text, welcher gemeint ist. Das gilt auch für Bilder und Alt-Texte. Für jeden Mangel gilt: Benenne ihn, ordne ihn der verursachenden Stufe zu und behebe ihn dort. Ein Lektorat ändert Sprache, nicht Inhalt, Keywords oder Ton.
+
+**3-Persona-Prüfung (6-Augen-Prinzip).** Nach dem ersten vollständigen Entwurf prüfen drei Rollen getrennt, ob die Vorgaben eingehalten sind. Wo Subagenten verfügbar sind, bekommt jede Rolle einen eigenen Subagenten, der die Urteile der anderen nicht kennt; alle erhalten dieselbe Kontextdatei mit Auftragskarte, Richtlinien, Quellen und Pfad zum Text.
+
+1. **Projektmanager des Auftraggebers:** Sind alle Vorgaben aus dem Briefing erfüllt (je Vorgabe mit Fundstelle)? Stimmt jede Zahl mit ihrer Quelle (Quelle aufrufen, Rechnung nachrechnen, Zitat wörtlich prüfen)? Hält der Text die Qualität anderer Veröffentlichungen des Auftraggebers, und gibt es Formulierungen, die zu nah an dessen eigenen Texten liegen?
+2. **Zielpersona Leser:** Liest zuerst nur den Text. Ist er leicht zu verstehen, spricht er Probleme und Wünsche der Persona an, bleibt eine Suchfrage offen, fühlt sie sich zum Handeln aufgerufen?
+3. **Redaktion des Mediums oder der Website:** Passt der Beitrag zu dem Medium oder der Website, auf der er erscheint? Passt er zum Tone of Voice (mindestens drei veröffentlichte Beiträge lesen) und zu deren Richtlinien (suchen; sonst die vom Nutzer gelieferten)? Eigenwerbung, Recht (z. B. UWG), Keyword-Stuffing, Quellen, CTA?
+
+**Extreme Prüfer (zusätzlich, Pflicht).** Die drei Rollen oben reichen nicht. Zusätzlich prüfen mindestens zwei außergewöhnliche oder extreme Rollen, jede als eigener Subagent ohne Kenntnis der anderen Urteile, mit derselben Kontextdatei:
+
+- **Fachprüfer der Gegenseite** (Pflicht, sobald der Text Zahlen, Förderung, Recht, Gesundheit oder Normen nennt): Sachbearbeiterin der zuständigen Stelle, Fachverband oder Behörde. Sucht jede Angabe, die falsch, veraltet, zu absolut oder zu optimistisch ist, und prüft sie an der aktuellen Primärquelle, auch auf Änderungen zum nächsten Jahreswechsel.
+- **Abmahnanwalt** (Pflicht bei Werbetexten, Kundenseiten und Texten mit Preisen): Irreführung, Garantie- und Erfolgsversprechen, Preisangaben, Siegel und Zertifikate, Grenze zur Rechts- und Steuerberatung, Heilversprechen, Bild- und Zitatrechte.
+- **Missgünstiger Fachkollege oder Konkurrent:** will den Autor bloßstellen. Fachfehler, schiefe Begriffe, Tippfehler, falsche Trennungen, uneinheitliche Schreibweisen, kaputte Links (jeden Link abrufen).
+- **Leser am Rand der Zielgruppe:** Einsteiger ohne Vorwissen, misstrauischer Leser mit wenig Geld oder Zeit, Nicht-Muttersprachler oder Screenreader-Nutzer (Alt-Texte, Linktexte, Überschriftenfolge). Wo bleibt er hängen, was versteht er falsch?
+- **Der Auftraggeber oder Autor selbst:** Steht etwas in seinem Namen, das er nie gesagt hat, das übertreibt oder ihn angreifbar macht?
+
+Befunde der extremen Prüfer vor dem Umsetzen an der Primärquelle gegenprüfen: Sie irren auch, und zwei Prüfer können sich widersprechen. Maßgeblich ist die Quelle, nicht die Mehrheit. Das Prüfprotokoll nennt die Voten regulär und extrem getrennt.
+
+Eindeutige Mängel behebst du direkt. Alles, was eine Entscheidung des Kunden braucht, legst du als höchstens vier nummerierte Entscheidungen vor.
 
 Das Prüfprotokoll nennt nur Abweichungen und offene Punkte, keine erfüllten Punkte.
 
@@ -120,10 +142,11 @@ Das Prüfprotokoll nennt nur Abweichungen und offene Punkte, keine erfüllten Pu
 
 Erstelle das Paket für das CMS (Regeln in [references/seo.md](references/seo.md) und [references/bilder.md](references/bilder.md)):
 
-- SEO-Title (50 bis 60 Zeichen), Meta-Description (140 bis 155 Zeichen), beide mit Fokus-Keyword vorne. Zeichen mit `python3 scripts/zaehlen.py --zeichen "…"` zählen und angeben. Die Pixelbreite prüft der Nutzer in einer Snippet-Vorschau.
+- SEO-Title (50 bis 60 Zeichen), Meta-Description (140 bis 155 Zeichen), beide mit Fokus-Keyword vorne. Zeichen mit `python3 scripts/zaehlen.py --zeichen "…"` zählen und angeben. Die Pixelbreite prüft der Nutzer in einer Snippet-Vorschau. Nach jeder Änderung an Begriffen im Text (z. B. Personenbezeichnungen) Title und Description darauf abgleichen.
 - URL-Slug mit Fokus-Keyword, Kleinbuchstaben, ä → ae usw.
 - Bildvorschläge: Platz im Text, Art, Briefing oder Bild-Prompt, Dateiname, Alt-Text.
 - Hashtags nur auf Wunsch, als Vorschlag ohne Aussage zur Häufigkeit.
+- Liefert der Kunde nach dem Gegenlesen eine korrigierte Fassung, ist sie die Quelle: alles übernehmen, Ausgabedateien daraus neu erzeugen, Abweichungen von den Stilregeln nur benennen.
 
 ## Ausgabe
 

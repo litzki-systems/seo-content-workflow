@@ -18,6 +18,8 @@ Bilder gliedern lange Texte, erklären, was Worte schlecht erklären, und bringe
 | KI-Bild | Stimmung, abstrakte Idee | Bild-Prompt auf Englisch (die meisten Bildmodelle verstehen ihn besser) mit Motiv, Stil, Licht, Format |
 | Tabelle | Zahlen, Vergleich, Schritte | fertige Tabelle in Markdown |
 
+Text im Bild (Headline, Beschriftung) folgt den Überschriften-Regeln in seo.md: ein Satz steht in einer Zeile, solange er passt, ohne künstlichen Umbruch.
+
 ## Dateiname
 
 - Kleinbuchstaben, Bindestriche, Umlaute ausgeschrieben, beschreibend, ohne Füllwörter.

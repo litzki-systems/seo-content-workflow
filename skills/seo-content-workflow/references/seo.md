@@ -53,6 +53,7 @@ Personenbezeichnungen in Begriffslisten („Energieberater“, „Steuerberater�
 - Die Überschrift sagt, was im Abschnitt steht. Frageform, wenn der Abschnitt eine Suchfrage beantwortet.
 - Wichtige Begriffe nach vorne. Höchstens ein Keyword-Begriff je Überschrift; zwei wirken überladen.
 - Keine Doppelpunkt-Kaskaden („Gewerbe: Anmeldung: So geht’s“).
+- Keine künstlichen Umbrüche: eine Überschrift ist ein Satz und steht in einer Zeile, solange sie passt. Kein `<br>`, kein Stapeln für die Wirkung (wirkt wie Boulevard oder YouTube-Vorschaubild). Reicht die Breite nicht, bricht sie natürlich um.
 - Beim Optimieren der Überschriften den Fließtext nicht ändern. Passt eine neue Überschrift nicht mehr zum Abschnitt, ist die Überschrift falsch, nicht der Abschnitt.
 
 ## 4. FAQ

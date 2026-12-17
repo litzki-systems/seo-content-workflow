@@ -1,6 +1,7 @@
 {
-  "name": "seo-content-workflow",
-  "version": "1.0.0",
+  "name": "litzki-seo-content-workflow",
+  "displayName": "Litzki SEO-Content-Workflow",
+  "version": "1.1.1",
   "description": "Deutschsprachige SEO-Texte in sieben geprüften Stufen: Auftrag, Material, Gliederung, Entwurf, Optimierung, Prüfung, Veröffentlichung. Erfindet keine Erfahrungen, Quellen oder Messwerte.",
   "author": {
     "name": "Thorsten Litzki",
@@ -9,5 +10,17 @@
   "homepage": "https://github.com/litzki-systems/seo-content-workflow",
   "repository": "https://github.com/litzki-systems/seo-content-workflow",
   "license": "MIT",
-  "keywords": ["seo", "content", "copywriting", "german", "deutsch", "blog", "meta-description", "lektorat"]
+  "keywords": [
+    "seo",
+    "content",
+    "copywriting",
+    "german",
+    "deutsch",
+    "blog",
+    "meta-description",
+    "lektorat"
+  ],
+  "supportUrl": "https://github.com/litzki-systems/seo-content-workflow/issues",
+  "documentationUrl": "https://github.com/litzki-systems/seo-content-workflow#readme",
+  "privacyPolicyUrl": "https://github.com/litzki-systems/seo-content-workflow#datenschutz"
 }
